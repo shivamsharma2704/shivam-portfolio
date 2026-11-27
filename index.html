@@ -1,36 +1,58 @@
-<!DOCTYPE HTML>
-<HTML> 
-    <HEAD>
-        <TITLE> Shivam - Portfolio </TITLE>
- <STYLE>
-    body { font-family: Arial; text-align: center; background: linear-gradient(#ff9a9e, #fad0c4); padding: 20px; margin: 0; }
- .box { background: white; padding: 30px; border-radius: 20px; max-width: 500px; margin: auto; box-shadow: 0 5px 20px rgba(0,0,0,0.2); } 
- img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #E1306C; } 
- h1 { margin-bottom: 5px; } 
- .skills { background: #f8f8f8; padding: 15px; border-radius: 10px; } 
- input, textarea { width: 90%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 1px solid #ccc; } 
- button { background: #E1306C; color: white; padding: 12px 25px; border: none; border-radius: 20px; cursor: pointer; font-size: 16px; } 
- a { text-decoration: none; color; #E1306C; font-weight: bold; } 
- </STYLE>
-    </HEAD>
-    <body>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shivam - Portfolio</title>
+<style>
+body { font-family: Arial; text-align: center; background: linear-gradient(#ff9a9e, #fad0c4); padding: 20px; margin: 0; }
+.box { background: white; padding: 30px; border-radius: 20px; max-width: 500px; margin: auto; box-shadow: 0 5px 20px rgba(0,0,0,0.2); }
+img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #E1306C; }
+h1 { margin-bottom: 5px; }
+.skills, .project { background: #f8f8f8; padding: 15px; border-radius: 10px; margin: 15px 0; text-align: left; }
+.project h4 { margin: 0 0 5px 0; color: #E1306C; }
+input, textarea { width: 90%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 1px solid #ccc; }
+button { background: #E1306C; color: white; padding: 12px 25px; border: none; border-radius: 20px; cursor: pointer; font-size: 16px; }
+a { text-decoration: none; color: #E1306C; font-weight: bold; }
+</style>
+</head>
+<body>
 
 <div class="box">
-    <img src="photo.jpg.png" alt="My Photo">
-<h1> Hi, I'm Shivam </h1>
+<img src="photo.jpg" alt="My Photo">
+<h1>Hi, I'm Shivam </h1>
 <p>I am learning to become a software developer.</p>
-<p> I live in Talwara, Punjab. I love to learn new things and build websites.</p>
+<p>I live in Talwara, Punjab. I love to learn new things and build websites.</p>
 
 <div class="skills">
-    <h3> My Skills</h3>
-    <p> HTML - Learning <br>
-    Computer Basics <br>
-    Hard Work </p>
+<h3>My Skills</h3>
+<p> HTML - Learning<br>
+ CSS - Learning<br>
+ JavaScript - Basics<br>
+ GitHub Pages</p>
 </div>
-<h3> Follow Me</h3>
-<a href="https://instagram.com/shivammoudgil92" target="_blank"> Instagram - @shivammoudgil92</a>
-<h3> Contact Me</h3>
-<input type="text" id="name" placeholder="Shivam Sharma">
+
+<h3>🚀 My Projects</h3>
+
+<div class="project">
+<h4>1. Personal Portfolio Website</h4>
+<p>Meri pehli live website. HTML, CSS, JavaScript se banayi aur GitHub Pages pe deploy ki.</p>
+<p><a href="https://shivamsharma2704.github.io/shivam-portfolio/" target="_blank">View Live →</a></p>
+</div>
+
+<div class="project">
+<h4>2. Contact Form with JavaScript</h4>
+<p>Naam likhte hi Thank You message dikhata hai. JavaScript ka pehla kaam.</p>
+</div>
+
+<div class="project">
+<h4>3. Coming Soon...</h4>
+<p>Agla project bahut jaldi aa raha hai. Stay tuned!</p>
+</div>
+
+<h3>Follow Me</h3>
+<a href="https://instagram.com/shivammoudgil92" target="_blank">📸 Instagram - @shivammoudgil92</a>
+
+<h3>Contact Me</h3>
+<input type="text" id="name" placeholder="Your Name">
 <br>
 <textarea id="msg" placeholder="Your Message"></textarea>
 <br>
@@ -40,10 +62,11 @@
 </div>
 
 <script>
-    function sendMsg() {
-        var name = document.getElementById("name").value;
-        document.getElementById("thanks").innerHTML = "Thanks " + name + "! Message mil gaya ";
-    }
+function sendMsg() {
+  var name = document.getElementById("name").value;
+  document.getElementById("thanks").innerHTML = "Thanks " + name + "! Message mil gaya";
+}
 </script>
-    </body>
-</HTML>
+
+</body>
+</html>
